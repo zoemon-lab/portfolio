@@ -1,0 +1,27 @@
+{
+  "name": "ポートフォリオ｜学びの記録写真",
+  "short_name": "ポートフォリオ",
+  "description": "単元（章）と生徒を選んで撮影（カメラ or 写真を選ぶ、複数可）。写真は自動で縮小（長い辺1600px）して端末の中（IndexedDB）に保存、サーバーへは送りません。生徒×単元の表で枚数が一目でわかり（撮り忘れが見える）、生徒ごとの時系",
+  "id": "/portfolio/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#9333ea",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
